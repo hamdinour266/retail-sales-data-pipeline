@@ -20,6 +20,7 @@ retail-sales-data-pipeline/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
 ## Key Features
 - ##Sales KPIs: Total revenue (CA), distinct ticket count, and average basket value (panier moyen)
 
