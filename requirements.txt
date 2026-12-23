@@ -1,0 +1,2 @@
+# This pipeline uses the Python standard library (csv, pathlib).
+# Add external packages below if extending the project (e.g. pandas>=2.0, pytest>=7.0).
