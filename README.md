@@ -32,7 +32,16 @@ retail-sales-data-pipeline/
 
 ## Local Setup & Execution
 
-```python -m venv .venv
+```bash
+python -m venv .venv
 .venv\Scripts\activate
 python src/sales_pipeline.py
+```
+**Run the pipeline:**
+```bash
+python src/sales_pipeline.py
+```
+If you add external packages later, list them in requirements.txt and install them with:
+```bash
+pip install -r requirements.txt
 ```
